@@ -1,9 +1,9 @@
 {
   "name": "supergloom",
-  "displayName": "supergloom",
+  "displayName": "Supergloom",
   "description": "Gloom Contrast color theme with improved syntax highlighting",
-  "version": "1.0.0",
-  "publisher": "Stefan Hirschmann",
+  "version": "1.0.1",
+  "publisher": "StefanHirschmann",
   "icon": "logo/logo256.png",
   "repository": {
     "url": "https://github.com/hirschmann/vscode-supergloom-theme.git"
